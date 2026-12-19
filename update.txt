@@ -1,4 +1,4 @@
 version=@1020B
-url=https://github.com/luisandresreyescaceres1234-sudo/MetricOs/releases/download/v1020B/MetricOS1000.exe
+url=https://github.com/luisandresreyescaceres1234-sudo/MetricOs/releases/download/1020B/MetricOS1000.exe
 sha256=715C77CD91174DECDCB7AFA0DD1E9E2574811FE62058B6C9B591707CF26E592C
 note=Mejoras y correcciones
