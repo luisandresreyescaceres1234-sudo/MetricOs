@@ -1,4 +1,4 @@
 version=@1030A
-url=https://github.com/luisandresreyescaceres1234-sudo/MetricOs/releases/download/1020B/MetricOS1000.exe
+url=https://github.com/luisandresreyescaceres1234-sudo/MetricOs/releases/download/1030A/MetricOS1000.exe
 sha256=BB859B8C169CA24E07A4D5B37424C713B6B1A0752775A9A5C59BE724DD2D668E
 note=Icon added, new improves and more comming soon
