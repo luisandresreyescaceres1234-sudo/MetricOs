@@ -1,4 +1,4 @@
-version=@1030Bbq
-url=https://github.com/luisandresreyescaceres1234-sudo/MetricOs/releases/download/1030Bbq/MetricOS1000.exe
-sha256=1D09FCABB3E422639BD911F16E976DDF310AE8D344134089BFEF7138E2B30F75
-note=Bugs fixed related to the memory saving (Run as administrator in order to install this version)
+version=@1030Bbw
+url=https://github.com/luisandresreyescaceres1234-sudo/MetricOs/releases/download/1030Bbw/MetricOS1000.exe
+sha256=4CC099BFC632DED9AAAD44791C13BA7702F51D24870456FE5AD084D09F5B2A86
+note=Bugs fixed related to the memory saving, profiles added (Run as administrator in order to install this version)
