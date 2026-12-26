@@ -1,4 +1,4 @@
-version=@1030Bbh
-url=https://github.com/luisandresreyescaceres1234-sudo/MetricOs/releases/download/1030Bbh/MetricOS1000.exe
-sha256=D472713840DA14064985FBC4631825FFAE0A58382A1DB33A7C3F875FEF388512
+version=@1030Bbi
+url=https://github.com/luisandresreyescaceres1234-sudo/MetricOs/releases/download/1030Bbi/MetricOS1000.exe
+sha256=44A3FB8B486EA3F74241A5765C42706EAF6219BBC4D3E4E0E5894F65D78AA0B2
 note=New improves, Snaker, paint app, music, new games, bugs fixed (Run as administrator in order to install this version)
